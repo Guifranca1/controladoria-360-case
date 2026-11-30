@@ -21,7 +21,6 @@
 11. [Limitações e próximos passos](#limitações-e-próximos-passos)
 12. [Tecnologias](#tecnologias)
 13. [Competências demonstradas](#competências-demonstradas)
-14. [Contato](#contato)
 
 ---
 
@@ -203,4 +202,4 @@ O código-fonte fica num repositório privado. O acesso pode ser liberado sob so
 
 ---
 
-© [ANO] [SEU NOME]. Todos os direitos reservados.
+© 2026 Guilherme França de Castro. Todos os direitos reservados.
