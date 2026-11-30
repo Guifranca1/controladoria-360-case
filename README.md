@@ -199,10 +199,6 @@ Google Apps Script (V8) · Planilhas Google · Google Drive · HtmlService · Ca
 - **Produto:** desenho das telas a partir das perguntas da diretoria e reporte executivo automático.
 - **Qualidade e governança:** testes das regras, dados sintéticos determinísticos, perfis de acesso e cuidado com dados sensíveis.
 
-## Contato
-
-**[SEU NOME]** · [LinkedIn](https://www.linkedin.com/in/[SEU-PERFIL]) · [SEU E-MAIL]
-
 O código-fonte fica num repositório privado. O acesso pode ser liberado sob solicitação.
 
 ---
